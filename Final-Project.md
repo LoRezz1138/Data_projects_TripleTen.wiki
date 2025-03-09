@@ -4,6 +4,8 @@
 
 [Final Project Tableau Dashboard](https://public.tableau.com/views/LukePatrickFinalSprintTableauProject/SalesandOrderTotalsbyCustomerIncomeandOccupationalSegments?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
+[Charts and Graphs Workbook](https://github.com/LoRezz1138/final_project/blob/main/Backup%20Documentation/Charts%20and%20Graphs%20for%20Written%20Report.xlsx)
+
 **Customer Analysis Segmentation**
 
 ***
