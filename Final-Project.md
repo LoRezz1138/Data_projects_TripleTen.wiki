@@ -6,9 +6,9 @@
 
 [Charts and Graphs Workbook](https://github.com/LoRezz1138/final_project/blob/main/Backup%20Documentation/Charts%20and%20Graphs%20for%20Written%20Report.xlsx)
 
-**Customer Analysis Segmentation**
-
 ***
+
+**Customer Analysis Segmentation**
 
 As part of the final project for the Triple Ten BI Analytics bootcamp, I was tasked with performing a customer analysis segmentation to better understand the company's customer base. Using the provided test datasets—spanning food, menu, orders, restaurant, and users—I analyzed customer purchasing behavior and identified key customer segments. The objective was to determine who Zomato's customers are, how they interact with the platform, and which behaviors distinguish different customer groups.
 
