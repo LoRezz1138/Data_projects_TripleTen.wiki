@@ -1,5 +1,5 @@
 [Final Report](Zomato Report-Customer Analysis Segmentation.pdf)
-[Expanded Methodology](url here)
+[Expanded Methodology](https://github.com/LoRezz1138/Data_projects_TripleTen/blob/main/Zomato%20Report%20Supplement-Expanded%20Methodology%20Section.pdf)
 
 [Final Project Tableau Dashboard](https://public.tableau.com/views/LukePatrickFinalSprintTableauProject/SalesandOrderTotalsbyCustomerIncomeandOccupationalSegments?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
