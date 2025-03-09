@@ -1,4 +1,4 @@
-[Final Report](Zomato Report-Customer Analysis Segmentation.pdf)
+[Final Report](https://github.com/LoRezz1138/Data_projects_TripleTen/blob/main/Zomato%20Report-Customer%20Analysis%20Segmentation.pdf)
 
 [Expanded Methodology](https://github.com/LoRezz1138/Data_projects_TripleTen/blob/main/Zomato%20Report%20Supplement-Expanded%20Methodology%20Section.pdf)
 
