@@ -2,6 +2,7 @@
 ***
 
 **Shopify App Analysis**
+
 This project aimed to analyze the landscape of Shopify apps using data scraped from the Shopify App Store. The objective was to identify key factors influencing app success through Power BI visualizations and DAX calculations.
 
 Key focus areas included:
