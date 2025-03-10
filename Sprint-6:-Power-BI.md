@@ -1,6 +1,6 @@
 [Spotify App Analysis Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNWNjZjUwNTktOGQ1NC00NDZjLTlmYTUtZjRlNjNkNjE0ODUwIiwidCI6IjEzNzI1ZTE1LTcwYWItNDk5NC1iY2EzLWY2M2VlZDkzYzc0YiIsImMiOjN9&embedImagePlaceholder=true&pageName=84d7836a478ffea01bf8)
 
-[Dashboard PDF](https://github.com/LoRezz1138/sprint_6_project/blob/main/Luke%20Patrick%20Sprint%206%20Power%20BI%20Project.pdf)
+[Dashboard PDF](https://github.com/LoRezz1138/Data_projects_TripleTen/blob/main/Luke%20Patrick%20Sprint%206%20Power%20BI%20Project%20(1).pdf)
 ***
 
 **Shopify App Analysis**
